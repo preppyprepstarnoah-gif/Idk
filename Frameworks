@@ -1,0 +1,12 @@
+    // MyUIDylib/MyView.swift
+    import SwiftUI
+
+    public struct MyCustomView: View {
+        public init() {} // Public initializer for external access
+
+        public var body: some View {
+            Text("Hello from My UI Dylib!")
+                .font(.largeTitle)
+                .foregroundColor(.blue)
+        }
+    }
